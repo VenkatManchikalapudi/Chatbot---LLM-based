@@ -1,0 +1,69 @@
+.chat-card {
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.chat-messages {
+  height: 420px;
+  max-height: 60vh;
+  overflow-y: auto;
+  background: radial-gradient(circle at top left, #1f2937, #020617 75%);
+}
+
+.status-pill {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+}
+
+.message-row {
+  display: flex;
+  margin-bottom: 0.5rem;
+}
+
+.message-row.me {
+  justify-content: flex-end;
+}
+
+.message-bubble {
+  max-width: 80%;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.9rem;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.message-row.me .message-bubble {
+  background-color: #2563eb;
+  color: #e5efff;
+  border-bottom-right-radius: 0.2rem;
+}
+
+.message-row.other .message-bubble {
+  background-color: #111827;
+  color: #e5e7eb;
+  border-bottom-left-radius: 0.2rem;
+}
+
+.message-meta {
+  display: block;
+  font-size: 0.7rem;
+  opacity: 0.7;
+  margin-top: 0.1rem;
+}
+
+.card-footer {
+  background-color: #020617;
+}
+
+.card-header {
+  background-color: #020617;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.3);
+}
+
+body {
+  background: radial-gradient(circle at top, #0f172a, #020617 70%);
+}
+
+
